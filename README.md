@@ -12,18 +12,27 @@ This tool helps decision-makers compare different business scenarios and choose 
 
 ### Key Features
 Interactive Scenario Planning
+
 Best, Realistic & Worst Case Analysis
+
 Gross Margin Target Evaluation
 
 ### Business Value
 Optimize pricing strategies
+
 Improve profitability
+
 Reduce financial risk
+
 Support data-driven decision making
+
 Compare multiple business scenarios instantly
 
 ### Tools Used
 Microsoft Excel
+
 Data Validation
+
 Conditional Formatting
+
 Scenario Planning
