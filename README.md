@@ -1,5 +1,6 @@
 # Sales-Scenario-Planning-Gross-Margin-Analysis-Tool
 ## An interactive Excel-based scenario planning tool for pricing strategy, gross margin analysis, and profitability optimization.
+
 ###  Overview
 
 This project is an interactive Excel-based Scenario Planning Tool designed to support pricing and profitability decisions. It enables Sales and Finance teams to simulate multiple business scenarios and evaluate their impact on Gross Margin before implementing sales strategies.
