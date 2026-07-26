@@ -37,3 +37,6 @@ Data Validation
 Conditional Formatting
 
 Scenario Planning
+
+### Dashboard preview
+![Dashboard](https://github.com/sithi746/Sales-Scenario-Planning-Gross-Margin-Analysis-Tool/blob/main/Sales%20Scenario%20Planning%20Tool.png)
